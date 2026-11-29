@@ -85,6 +85,7 @@ _All-in-one calculator platforms covering multiple domains._
 
 ## Everyday Life
 
+- [ALink Tip Calculator](https://tools.alinkgram.com/tip-calculator/) — Calculate a user-selected tip, total and even whole-person split, with per-person amounts rounded for display.
 - [Tip Calculator](https://www.omnicalculator.com/finance/tip) — Restaurant tip percentage.
 - [Date Calculator](https://www.timeanddate.com/date/dateadd.html) — Date arithmetic.
 - [Sleep Cycle Calculator](https://calnex.pro/en_US/calculators/daily/sleep_cycle_calculator) — Optimal wake-up time based on sleep cycles.
