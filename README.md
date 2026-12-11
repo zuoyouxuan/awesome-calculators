@@ -73,6 +73,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Ohm's Law Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-ohms) — DigiKey Ohm's law tool.
 - [Ideal Gas Law Calculator](https://www.omnicalculator.com/physics/ideal-gas-law) — PV=nRT calculations.
 - [Velocity Calculator](https://calnex.pro/en_US/calculators/physics/velocity_calculator) — Speed, distance, time with formulas & steps.
+- [Gaming PC Hosting Electricity Calculator](https://vexioagency.github.io/pc-hosting-costs/) — Estimates extra electricity cost and the paid hours needed to cover it, using separate wall-power readings for waiting and active play.
 - [Gravity Calculator](https://calnex.pro/en_US/calculators/physics/gravity_calculator) — Gravitational force between two objects.
 - [Density Calculator](https://www.calculatorsoup.com/calculators/physics/density.php) — Density, mass & volume.
 
