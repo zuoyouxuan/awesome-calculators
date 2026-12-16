@@ -46,6 +46,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [ROI Calculator](https://www.omnicalculator.com/finance/roi) — Return on investment estimator.
 - [Coffee Compound Shocker](https://calnex.pro/en_US/calculators/finance/coffee_compound) — See the shocking opportunity cost of daily coffee spending.
 - [Discount & Markup Calculator](https://www.omnicalculator.com/finance/markup) — Calculate discounts and markups.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) — Free Whatnot seller fee calculator using tiered commission by category and price, plus payment processing, to show exactly what sellers keep per sale.
 
 ## Health & Fitness
 
