@@ -38,6 +38,7 @@ _All-in-one calculator platforms covering multiple domains._
 
 ## Finance & Investment
 
+- [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) — Free eBay fee calculator showing final value fees by category, including shipping in the fee base, and exactly what sellers keep per order.
 - [Mortgage Calculator](https://www.calculator.net/mortgage-calculator.html) — Classic mortgage payment estimator.
 - [Compound Interest Calculator](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator) — Official SEC compound interest tool.
 - [Compound Interest Calculator (Interactive)](https://calnex.pro/en_US/calculators/finance/compound_interest_calculator) — Visual compound interest with charts, daily/monthly/yearly contributions.
