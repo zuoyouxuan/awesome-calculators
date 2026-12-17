@@ -46,6 +46,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [ROI Calculator](https://www.omnicalculator.com/finance/roi) — Return on investment estimator.
 - [Coffee Compound Shocker](https://calnex.pro/en_US/calculators/finance/coffee_compound) — See the shocking opportunity cost of daily coffee spending.
 - [Discount & Markup Calculator](https://www.omnicalculator.com/finance/markup) — Calculate discounts and markups.
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) — Compare published EU packaging EPR registration, representative and eco-fee costs by country (DE/FR/AT/ES/IT) for marketplace sellers. Free, no sign-up.
 
 ## Health & Fitness
 
