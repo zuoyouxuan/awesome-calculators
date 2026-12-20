@@ -91,6 +91,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Water Intake Calculator](https://calnex.pro/en_US/calculators/daily/water_intake_calculator) — Daily hydration needs based on weight & activity.
 - [Random Number Generator](https://www.random.org/) — True random number generation.
 - [QR Code Generator](https://calnex.pro/en_US/tools/qr_code_generator) — Custom QR code with colors & sizes.
+- [Gravel Calculator](https://gravel-calculator-six.vercel.app/) — Free gravel calculator: tons, cubic yards and bags for a driveway or path, with compaction allowance and metric/imperial units. No sign-up.
 
 ## Privacy-First Tools
 
