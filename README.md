@@ -46,6 +46,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [ROI Calculator](https://www.omnicalculator.com/finance/roi) — Return on investment estimator.
 - [Coffee Compound Shocker](https://calnex.pro/en_US/calculators/finance/coffee_compound) — See the shocking opportunity cost of daily coffee spending.
 - [Discount & Markup Calculator](https://www.omnicalculator.com/finance/markup) — Calculate discounts and markups.
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) — Free Etsy fee calculator: listing, transaction, processing and regulatory fees per sale, plus what you keep and the price needed to net a target. No sign-up.
 
 ## Health & Fitness
 
