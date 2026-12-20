@@ -57,6 +57,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Pregnancy Due Date Calculator](https://www.whattoexpect.com/due-date-calculator/) — Pregnancy due date estimator.
 - [Macro Calculator](https://calnex.pro/en_US/calculators/health/macro_calculator) — Protein, carbs, and fat targets by fitness goal.
 - [Heart Rate Zone Calculator](https://calnex.pro/en_US/calculators/health/heart_rate_zone_calculator) — Training zones based on max heart rate.
+- [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) — Free HYROX training plan generator: 4, 8 or 12 week plan by level and training days, with station work, simulations and a taper. Independent tool, no sign-up.
 
 ## Math & Statistics
 
