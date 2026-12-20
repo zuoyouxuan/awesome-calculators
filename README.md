@@ -91,6 +91,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Water Intake Calculator](https://calnex.pro/en_US/calculators/daily/water_intake_calculator) — Daily hydration needs based on weight & activity.
 - [Random Number Generator](https://www.random.org/) — True random number generation.
 - [QR Code Generator](https://calnex.pro/en_US/tools/qr_code_generator) — Custom QR code with colors & sizes.
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) — Free generator size calculator: tap appliances to get running watts, motor-start peak and the generator size class you need. No sign-up.
 
 ## Privacy-First Tools
 
