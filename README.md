@@ -46,6 +46,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [ROI Calculator](https://www.omnicalculator.com/finance/roi) — Return on investment estimator.
 - [Coffee Compound Shocker](https://calnex.pro/en_US/calculators/finance/coffee_compound) — See the shocking opportunity cost of daily coffee spending.
 - [Discount & Markup Calculator](https://www.omnicalculator.com/finance/markup) — Calculate discounts and markups.
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) — Free Stripe fee calculator: fee, what you keep and effective rate at US pricing, plus reverse calculation to net a target amount. No sign-up.
 
 ## Health & Fitness
 
