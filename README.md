@@ -60,6 +60,7 @@ _All-in-one calculator platforms covering multiple domains._
 
 ## Math & Statistics
 
+- [Balanced Parenthesis Structure Count](https://feutex.com/tools/balanced-parenthesis-count/) — Count valid parenthesis strings and ordered binary tree shapes using Catalan numbers.
 - [Desmos Graphing Calculator](https://www.desmos.com/calculator) — Advanced interactive graphing.
 - [Wolfram Alpha](https://www.wolframalpha.com/) — Computational knowledge engine.
 - [Normal Distribution Calculator](https://calnex.pro/en_US/calculators/math/normal_distribution_calculator) — Gaussian distribution with interactive charts.
