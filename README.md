@@ -72,6 +72,7 @@ _All-in-one calculator platforms covering multiple domains._
 
 - [Ohm's Law Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-ohms) — DigiKey Ohm's law tool.
 - [Ideal Gas Law Calculator](https://www.omnicalculator.com/physics/ideal-gas-law) — PV=nRT calculations.
+- [Stereo Camera Depth Estimate](https://feutex.com/tools/stereo-depth-triangulation/) — Estimate distance and first-order uncertainty from stereo image disparity.
 - [Velocity Calculator](https://calnex.pro/en_US/calculators/physics/velocity_calculator) — Speed, distance, time with formulas & steps.
 - [Gravity Calculator](https://calnex.pro/en_US/calculators/physics/gravity_calculator) — Gravitational force between two objects.
 - [Density Calculator](https://www.calculatorsoup.com/calculators/physics/density.php) — Density, mass & volume.
