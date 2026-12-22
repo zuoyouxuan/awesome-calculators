@@ -41,6 +41,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Mortgage Calculator](https://www.calculator.net/mortgage-calculator.html) — Classic mortgage payment estimator.
 - [Compound Interest Calculator](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator) — Official SEC compound interest tool.
 - [Compound Interest Calculator (Interactive)](https://calnex.pro/en_US/calculators/finance/compound_interest_calculator) — Visual compound interest with charts, daily/monthly/yearly contributions.
+- [Freelance Rate Calculator](https://aimakemoney.io/tools/freelance-rate-calculator) — Estimates hourly pay after fees and the surcharge for an extra revision on a fixed-price job.
 - [Loan Calculator](https://www.bankrate.com/loans/loan-calculator/) — Bankrate loan amortization.
 - [WACC Calculator](https://calnex.pro/en_US/calculators/finance/wacc_calculator) — Weighted average cost of capital for business.
 - [ROI Calculator](https://www.omnicalculator.com/finance/roi) — Return on investment estimator.
