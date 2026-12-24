@@ -35,6 +35,7 @@
 _All-in-one calculator platforms covering multiple domains._
 
 - [**Calnex**](https://calnex.pro) — 147+ free calculators covering finance, health, math, physics, conversions, and daily life. All calculations run **locally in your browser** — zero data upload, no registration needed. 12 language locales. ⭐
+- [LaunchCostKit](https://launchcostkit.com/) — 16 free business calculators covering AI subscriptions, domain renewals, website hosting and WhatsApp marketing costs. No registration required.
 
 ## Finance & Investment
 
