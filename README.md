@@ -41,6 +41,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Mortgage Calculator](https://www.calculator.net/mortgage-calculator.html) — Classic mortgage payment estimator.
 - [Compound Interest Calculator](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator) — Official SEC compound interest tool.
 - [Compound Interest Calculator (Interactive)](https://calnex.pro/en_US/calculators/finance/compound_interest_calculator) — Visual compound interest with charts, daily/monthly/yearly contributions.
+- [FI Plan Lab FIRE Number Calculator](https://www.fiplanlab.com/fire-number-calculator) — Estimates the portfolio needed for a given annual spending level and withdrawal rate.
 - [Loan Calculator](https://www.bankrate.com/loans/loan-calculator/) — Bankrate loan amortization.
 - [WACC Calculator](https://calnex.pro/en_US/calculators/finance/wacc_calculator) — Weighted average cost of capital for business.
 - [ROI Calculator](https://www.omnicalculator.com/finance/roi) — Return on investment estimator.
