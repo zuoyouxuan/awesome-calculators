@@ -89,6 +89,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Date Calculator](https://www.timeanddate.com/date/dateadd.html) — Date arithmetic.
 - [Sleep Cycle Calculator](https://calnex.pro/en_US/calculators/daily/sleep_cycle_calculator) — Optimal wake-up time based on sleep cycles.
 - [Water Intake Calculator](https://calnex.pro/en_US/calculators/daily/water_intake_calculator) — Daily hydration needs based on weight & activity.
+- [Water Intake Calculator by Play3rs](https://z-ax.com/water/water-intake-calculator/) - Estimates a daily water goal using body weight and activity.
 - [Random Number Generator](https://www.random.org/) — True random number generation.
 - [QR Code Generator](https://calnex.pro/en_US/tools/qr_code_generator) — Custom QR code with colors & sizes.
 
