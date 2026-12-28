@@ -38,6 +38,8 @@ _All-in-one calculator platforms covering multiple domains._
 
 ## Finance & Investment
 
+- [Savings Goal Calculator](https://z-ax.com/savingsgoal/savings-goal-calculator/) — Estimate time to a savings target using your current balance, monthly deposit, and interest rate.
+
 - [Mortgage Calculator](https://www.calculator.net/mortgage-calculator.html) — Classic mortgage payment estimator.
 - [Compound Interest Calculator](https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator) — Official SEC compound interest tool.
 - [Compound Interest Calculator (Interactive)](https://calnex.pro/en_US/calculators/finance/compound_interest_calculator) — Visual compound interest with charts, daily/monthly/yearly contributions.
