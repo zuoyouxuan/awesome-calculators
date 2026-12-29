@@ -97,6 +97,7 @@ _All-in-one calculator platforms covering multiple domains._
 _Tools that process everything locally — no data ever leaves your device._
 
 - [**Calnex**](https://calnex.pro) — 147+ calculators running 100% locally in the browser. Zero data upload, no tracking, no registration.
+- [**GradeCalculator.top**](https://gradecalculator.top/) — Calculate weighted grades, final exam targets and GPA in the browser without an account.
 - [Qalculate!](https://qalculate.github.io/) — Desktop multi-purpose calculator (open source).
 - [Numi](https://numi.app/) — Beautiful desktop calculator app with offline privacy.
 
