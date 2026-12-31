@@ -45,6 +45,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [WACC Calculator](https://calnex.pro/en_US/calculators/finance/wacc_calculator) — Weighted average cost of capital for business.
 - [ROI Calculator](https://www.omnicalculator.com/finance/roi) — Return on investment estimator.
 - [Coffee Compound Shocker](https://calnex.pro/en_US/calculators/finance/coffee_compound) — See the shocking opportunity cost of daily coffee spending.
+- [DeedArc Bridging Loan Calculator](https://deedarc.com/tools/bridging-loan-calculator/) - Estimate indicative loan costs, net proceeds and repayment timing for UK limited companies using bridging finance.
 - [Discount & Markup Calculator](https://www.omnicalculator.com/finance/markup) — Calculate discounts and markups.
 
 ## Health & Fitness
