@@ -73,6 +73,7 @@ _All-in-one calculator platforms covering multiple domains._
 - [Ohm's Law Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-ohms) — DigiKey Ohm's law tool.
 - [Ideal Gas Law Calculator](https://www.omnicalculator.com/physics/ideal-gas-law) — PV=nRT calculations.
 - [Velocity Calculator](https://calnex.pro/en_US/calculators/physics/velocity_calculator) — Speed, distance, time with formulas & steps.
+- [WhetBench Sharpening & Bevel Calculators](https://whetbench.com/calculators/) — Free 3D clamp bevel-angle trigonometry, 7-scale FEPA/JIS/micron grit conversion, and 18-steel carbide calculator suite.
 - [Gravity Calculator](https://calnex.pro/en_US/calculators/physics/gravity_calculator) — Gravitational force between two objects.
 - [Density Calculator](https://www.calculatorsoup.com/calculators/physics/density.php) — Density, mass & volume.
 
