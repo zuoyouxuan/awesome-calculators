@@ -35,6 +35,7 @@
 _All-in-one calculator platforms covering multiple domains._
 
 - [**Calnex**](https://calnex.pro) — 147+ free calculators covering finance, health, math, physics, conversions, and daily life. All calculations run **locally in your browser** — zero data upload, no registration needed. 12 language locales. ⭐
+- [Elegant Life Calculators](https://elegantlifeguides.com/calculators/) — Free browser calculators for home sizing, money, health, maths and everyday jobs, each with a worked example and downloadable result. No sign-up.
 
 ## Finance & Investment
 
@@ -118,4 +119,4 @@ Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work.
+To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work. 
