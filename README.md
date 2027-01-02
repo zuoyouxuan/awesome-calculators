@@ -76,6 +76,8 @@ _All-in-one calculator platforms covering multiple domains._
 - [Gravity Calculator](https://calnex.pro/en_US/calculators/physics/gravity_calculator) — Gravitational force between two objects.
 - [Density Calculator](https://www.calculatorsoup.com/calculators/physics/density.php) — Density, mass & volume.
 
+- [Concrete Calculator](https://homeconcretecalculator.com) — Work out how much concrete you need for a slab, footing or post hole — cubic yards, 80 lb bags and the cost, in one go.
+
 ## Unit Conversion
 
 - [Convert Units](https://www.convertunits.com/) — Comprehensive unit converter.
